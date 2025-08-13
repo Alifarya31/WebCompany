@@ -5,7 +5,7 @@ export const COMPANY_INFO: CompanyInfo = {
   name: 'PT. Inti Aryatama Mandiri',
   fullName: 'PT. INTI ARYATAMA MANDIRI',
   business: 'Professional Web Development & IT Solutions',
-  address: 'Jl. Mahkota Indah Blok GC I No. 4, Mangunjaya, Tambun Selatan Bekasi',
+  address: 'Jalan Pendidikan Blok GC No.1 No.4, RT.5/RW.3, Mangunjaya, Kec. Tambun Sel., Kabupaten Bekasi, Jawa Barat 17510',
   phone: '0812 8118 7427',
   email: 'intiaryatama.mandiri@gmail.com',
   npwp: '012396256543500',
