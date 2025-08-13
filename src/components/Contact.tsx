@@ -193,9 +193,9 @@ export default function Contact() {
                 discuss how we can bring your digital vision to life.
               </p>
               
-              <div className="bg-primary-50 rounded-xl p-6 mb-6">
+              <div className="bg-blue-50 rounded-xl p-6 mb-6">
                 <div className="flex items-center mb-3">
-                  <Clock className="text-primary-600 mr-2" size={20} />
+                  <Clock className="text-blue-600 mr-2" size={20} />
                   <span className="font-medium text-gray-900">Business Hours</span>
                 </div>
                 <div className="text-gray-600 text-sm space-y-1">
@@ -218,8 +218,8 @@ export default function Contact() {
                     onClick={item.action}
                     className="bg-white rounded-xl shadow-soft p-6 hover:shadow-medium transition-all duration-300 cursor-pointer group border border-gray-100"
                   >
-                    <div className="flex items-center justify-center w-12 h-12 bg-primary-100 rounded-xl mb-4 group-hover:bg-primary-600 transition-colors duration-300">
-                      <Icon className="text-primary-600 group-hover:text-white transition-colors duration-300" size={24} />
+                    <div className="flex items-center justify-center w-12 h-12 bg-blue-100 rounded-xl mb-4 group-hover:bg-blue-600 transition-colors duration-300">
+                      <Icon className="text-blue-600 group-hover:text-white transition-colors duration-300" size={24} />
                     </div>
                     <h4 className="font-semibold text-gray-900 mb-1">{item.title}</h4>
                     <p className="text-gray-600 text-sm">{item.info}</p>
@@ -263,7 +263,7 @@ export default function Contact() {
                     value={formData.name}
                     onChange={handleInputChange}
                     className={`
-                      w-full px-4 py-3 border rounded-xl focus:ring-2 focus:ring-primary-500 focus:border-transparent transition-colors
+                      w-full px-4 py-3 border rounded-xl focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-colors
                       ${errors.name ? 'border-red-300' : 'border-gray-300'}
                     `}
                     placeholder="Enter your full name"
@@ -282,7 +282,7 @@ export default function Contact() {
                     value={formData.email}
                     onChange={handleInputChange}
                     className={`
-                      w-full px-4 py-3 border rounded-xl focus:ring-2 focus:ring-primary-500 focus:border-transparent transition-colors
+                      w-full px-4 py-3 border rounded-xl focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-colors
                       ${errors.email ? 'border-red-300' : 'border-gray-300'}
                     `}
                     placeholder="Enter your email address"
@@ -303,7 +303,7 @@ export default function Contact() {
                     value={formData.phone}
                     onChange={handleInputChange}
                     className={`
-                      w-full px-4 py-3 border rounded-xl focus:ring-2 focus:ring-primary-500 focus:border-transparent transition-colors
+                      w-full px-4 py-3 border rounded-xl focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-colors
                       ${errors.phone ? 'border-red-300' : 'border-gray-300'}
                     `}
                     placeholder="Enter your phone number"
@@ -321,7 +321,7 @@ export default function Contact() {
                     name="company"
                     value={formData.company}
                     onChange={handleInputChange}
-                    className="w-full px-4 py-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-primary-500 focus:border-transparent transition-colors"
+                    className="w-full px-4 py-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-colors"
                     placeholder="Enter your company name"
                   />
                 </div>
@@ -380,7 +380,7 @@ export default function Contact() {
                   w-full py-4 px-6 rounded-xl font-medium transition-all duration-300 flex items-center justify-center
                   ${isSubmitting 
                     ? 'bg-gray-400 cursor-not-allowed' 
-                    : 'bg-primary-600 hover:bg-primary-700 hover:shadow-lg'
+                    : 'bg-blue-600 hover:bg-blue-700 hover:shadow-lg'
                   } text-white
                 `}
                 whileHover={!isSubmitting ? { scale: 1.02 } : {}}
