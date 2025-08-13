@@ -1,21 +1,27 @@
-'use client';
+"use client";
 
-import { motion } from 'framer-motion';
-import { useInView } from 'framer-motion';
-import { useRef, useState } from 'react';
-import { ExternalLink, Github } from 'lucide-react';
-import { PORTFOLIO } from '@/lib/constants';
-import Image from 'next/image';
+import { motion } from "framer-motion";
+import { useInView } from "framer-motion";
+import { useRef, useState } from "react";
+import { ExternalLink, Github } from "lucide-react";
+import { PORTFOLIO } from "@/lib/constants";
+import Image from "next/image";
 
-const categories = ['All', 'Company Profile', 'E-commerce', 'Landing Page', 'Web Application'];
+const categories = [
+  "All",
+  "Company Profile",
+  "E-commerce",
+  "Landing Page",
+  "Web Application",
+];
 
 export default function Portfolio() {
   const ref = useRef(null);
   const isInView = useInView(ref, { once: true, amount: 0.2 });
-  const [activeCategory, setActiveCategory] = useState('All');
+  const [activeCategory, setActiveCategory] = useState("All");
 
-  const filteredPortfolio = PORTFOLIO.filter(item => 
-    activeCategory === 'All' || item.category === activeCategory
+  const filteredPortfolio = PORTFOLIO.filter(
+    (item) => activeCategory === "All" || item.category === activeCategory
   );
 
   return (
@@ -32,8 +38,9 @@ export default function Portfolio() {
             Our <span className="text-gradient">Portfolio</span>
           </h2>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
-            Take a look at some of our recent projects and see how we've helped 
-            businesses transform their digital presence with modern, effective websites.
+            Take a look at some of our recent projects and see how we've helped
+            businesses transform their digital presence with modern, effective
+            websites.
           </p>
         </motion.div>
 
@@ -50,9 +57,10 @@ export default function Portfolio() {
               onClick={() => setActiveCategory(category)}
               className={`
                 px-6 py-3 rounded-full font-medium transition-all duration-300
-                ${activeCategory === category
-                  ? 'bg-primary-600 text-white shadow-lg'
-                  : 'bg-white text-gray-600 hover:bg-primary-50 hover:text-primary-600'
+                ${
+                  activeCategory === category
+                    ? "bg-blue-600 text-white shadow-lg"
+                    : "bg-white text-gray-600 hover:bg-blue-50 hover:text-blue-600"
                 }
               `}
             >
@@ -72,8 +80,8 @@ export default function Portfolio() {
               className="group bg-white rounded-2xl shadow-soft overflow-hidden hover:shadow-strong transition-all duration-300"
             >
               {/* Image Container */}
-              <div className="relative h-64 bg-gradient-to-br from-primary-100 to-blue-100 overflow-hidden">
-                <div className="absolute inset-0 bg-gradient-to-br from-primary-600 to-blue-600 opacity-90"></div>
+              <div className="relative h-64 bg-gradient-to-br from-blue-100 to-indigo-100 overflow-hidden">
+                <div className="absolute inset-0 bg-gradient-to-br from-blue-600 to-indigo-600 opacity-90"></div>
                 <div className="absolute inset-0 flex items-center justify-center">
                   <div className="text-white text-center">
                     <div className="w-16 h-16 bg-white/20 rounded-2xl flex items-center justify-center mx-auto mb-4">
@@ -111,7 +119,7 @@ export default function Portfolio() {
                   {item.technologies.map((tech, techIndex) => (
                     <span
                       key={techIndex}
-                      className="px-3 py-1 bg-primary-50 text-primary-600 text-xs font-medium rounded-full"
+                      className="px-3 py-1 bg-blue-50 text-blue-600 text-xs font-medium rounded-full"
                     >
                       {tech}
                     </span>
@@ -130,8 +138,12 @@ export default function Portfolio() {
             className="text-center py-16"
           >
             <div className="text-6xl mb-4">🔍</div>
-            <h3 className="text-2xl font-bold text-gray-900 mb-2">No Projects Found</h3>
-            <p className="text-gray-600">Try selecting a different category to see our work.</p>
+            <h3 className="text-2xl font-bold text-gray-900 mb-2">
+              No Projects Found
+            </h3>
+            <p className="text-gray-600">
+              Try selecting a different category to see our work.
+            </p>
           </motion.div>
         )}
 
@@ -147,16 +159,18 @@ export default function Portfolio() {
               Ready to Create Something Amazing?
             </h3>
             <p className="text-gray-600 mb-8 max-w-2xl mx-auto">
-              Every project in our portfolio started with a conversation. 
-              Let's discuss how we can bring your vision to life with a custom website 
+              Every project in our portfolio started with a conversation. Let's
+              discuss how we can bring your vision to life with a custom website
               that reflects your brand and achieves your business goals.
             </p>
             <motion.button
-              className="px-8 py-4 bg-primary-600 text-white rounded-xl font-medium hover:bg-primary-700 transition-colors"
+              className="px-8 py-4 bg-blue-600 text-white rounded-xl font-medium hover:bg-blue-700 transition-colors"
               whileHover={{ scale: 1.05, y: -2 }}
               whileTap={{ scale: 0.95 }}
               onClick={() => {
-                document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' });
+                document
+                  .getElementById("contact")
+                  ?.scrollIntoView({ behavior: "smooth" });
               }}
             >
               Start Your Project
@@ -176,36 +190,40 @@ export default function Portfolio() {
               Our Development Process
             </h3>
             <p className="text-gray-600 max-w-2xl mx-auto">
-              We follow a proven process to ensure every project is delivered on time, 
-              within budget, and exceeds expectations.
+              We follow a proven process to ensure every project is delivered on
+              time, within budget, and exceeds expectations.
             </p>
           </div>
 
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
             {[
               {
-                step: '01',
-                title: 'Discovery',
-                description: 'We learn about your business, goals, and requirements',
-                icon: '🔍',
+                step: "01",
+                title: "Discovery",
+                description:
+                  "We learn about your business, goals, and requirements",
+                icon: "🔍",
               },
               {
-                step: '02',
-                title: 'Design',
-                description: 'Create wireframes and visual designs for your approval',
-                icon: '🎨',
+                step: "02",
+                title: "Design",
+                description:
+                  "Create wireframes and visual designs for your approval",
+                icon: "🎨",
               },
               {
-                step: '03',
-                title: 'Development',
-                description: 'Build your website using modern technologies and best practices',
-                icon: '⚡',
+                step: "03",
+                title: "Development",
+                description:
+                  "Build your website using modern technologies and best practices",
+                icon: "⚡",
               },
               {
-                step: '04',
-                title: 'Launch',
-                description: 'Test, optimize, and launch your website to the world',
-                icon: '🚀',
+                step: "04",
+                title: "Launch",
+                description:
+                  "Test, optimize, and launch your website to the world",
+                icon: "🚀",
               },
             ].map((item, index) => (
               <motion.div
@@ -216,13 +234,15 @@ export default function Portfolio() {
                 className="bg-white rounded-xl p-6 shadow-soft text-center relative"
               >
                 <div className="absolute -top-4 left-1/2 transform -translate-x-1/2">
-                  <div className="w-8 h-8 bg-primary-600 text-white rounded-full flex items-center justify-center text-sm font-bold">
+                  <div className="w-8 h-8 bg-blue-600 text-white rounded-full flex items-center justify-center text-sm font-bold">
                     {item.step}
                   </div>
                 </div>
                 <div className="text-3xl mb-4 mt-2">{item.icon}</div>
                 <h4 className="font-bold text-gray-900 mb-2">{item.title}</h4>
-                <p className="text-gray-600 text-sm leading-relaxed">{item.description}</p>
+                <p className="text-gray-600 text-sm leading-relaxed">
+                  {item.description}
+                </p>
               </motion.div>
             ))}
           </div>

@@ -54,18 +54,18 @@ export default function Services() {
                 <div className={`
                   bg-white rounded-2xl shadow-soft p-8 h-full transition-all duration-300 
                   hover:shadow-strong hover:-translate-y-2 border border-gray-100
-                  ${service.popular ? 'ring-2 ring-primary-600 ring-opacity-50' : ''}
+                  ${service.popular ? 'ring-2 ring-blue-600 ring-opacity-50' : ''}
                 `}>
                   {service.popular && (
                     <div className="absolute -top-4 left-1/2 transform -translate-x-1/2">
-                      <span className="bg-primary-600 text-white px-4 py-1 rounded-full text-sm font-medium">
+                      <span className="bg-blue-600 text-white px-4 py-1 rounded-full text-sm font-medium">
                         Popular
                       </span>
                     </div>
                   )}
 
-                  <div className="flex items-center justify-center w-16 h-16 bg-primary-100 rounded-2xl mb-6 group-hover:bg-primary-600 transition-colors duration-300">
-                    <Icon className="text-primary-600 group-hover:text-white transition-colors duration-300" size={32} />
+                  <div className="flex items-center justify-center w-16 h-16 bg-blue-100 rounded-2xl mb-6 group-hover:bg-blue-600 transition-colors duration-300">
+                    <Icon className="text-blue-600 group-hover:text-white transition-colors duration-300" size={32} />
                   </div>
 
                   <h3 className="text-xl font-bold text-gray-900 mb-4">
@@ -79,14 +79,14 @@ export default function Services() {
                   <div className="space-y-3 mb-8">
                     {service.features.map((feature, featureIndex) => (
                       <div key={featureIndex} className="flex items-center space-x-3">
-                        <div className="w-2 h-2 bg-primary-600 rounded-full flex-shrink-0"></div>
+                        <div className="w-2 h-2 bg-blue-600 rounded-full flex-shrink-0"></div>
                         <span className="text-gray-700 text-sm">{feature}</span>
                       </div>
                     ))}
                   </div>
 
                   <motion.button
-                    className="group/btn inline-flex items-center justify-center w-full px-6 py-3 bg-primary-600 text-white rounded-xl font-medium hover:bg-primary-700 transition-all duration-300"
+                    className="group/btn inline-flex items-center justify-center w-full px-6 py-3 bg-blue-600 text-white rounded-xl font-medium hover:bg-blue-700 transition-all duration-300 shadow-md hover:shadow-lg"
                     whileHover={{ scale: 1.02 }}
                     whileTap={{ scale: 0.98 }}
                     onClick={() => {
@@ -94,7 +94,7 @@ export default function Services() {
                     }}
                   >
                     Get Started
-                    <ArrowRight className="ml-2 group-hover/btn:translate-x-1 transition-transform" size={16} />
+                    <ArrowRight className="ml-2 group-hover/btn:translate-x-1 transition-transform text-white" size={16} />
                   </motion.button>
                 </div>
               </motion.div>
@@ -109,7 +109,7 @@ export default function Services() {
           transition={{ duration: 0.8, delay: 0.8 }}
           className="mt-16"
         >
-          <div className="bg-gradient-to-br from-primary-50 via-blue-50 to-indigo-50 rounded-2xl p-8 md:p-12">
+          <div className="bg-gradient-to-br from-blue-50 via-indigo-50 to-purple-50 rounded-2xl p-8 md:p-12">
             <div className="text-center mb-10">
               <h3 className="text-3xl font-bold text-gray-900 mb-4">
                 Additional Services
@@ -176,7 +176,7 @@ export default function Services() {
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <motion.button
-                className="px-8 py-4 bg-primary-600 text-white rounded-xl font-medium hover:bg-primary-700 transition-colors"
+                className="px-8 py-4 bg-blue-600 text-white rounded-xl font-medium hover:bg-blue-700 transition-colors shadow-md hover:shadow-lg"
                 whileHover={{ scale: 1.05, y: -2 }}
                 whileTap={{ scale: 0.95 }}
                 onClick={() => {
@@ -186,7 +186,7 @@ export default function Services() {
                 Get Free Consultation
               </motion.button>
               <motion.button
-                className="px-8 py-4 bg-transparent border-2 border-primary-600 text-primary-600 rounded-xl font-medium hover:bg-primary-600 hover:text-white transition-colors"
+                className="px-8 py-4 bg-transparent border-2 border-blue-600 text-blue-600 rounded-xl font-medium hover:bg-blue-600 hover:text-white transition-colors shadow-md hover:shadow-lg"
                 whileHover={{ scale: 1.05, y: -2 }}
                 whileTap={{ scale: 0.95 }}
                 onClick={() => {
